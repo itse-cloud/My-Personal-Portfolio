@@ -1,0 +1,309 @@
+header{
+    background-color: #333;
+    color: #fff;
+    padding: 1px;
+    text-align: center;
+}
+
+nav{
+    background: green;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem;
+}
+nav a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover{
+    color: black;
+    border-radius: 8px;
+    padding: 6px;
+}
+body{
+    background-color: #1f242d;
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    height: 80vh;
+    padding: 60px 9% 0;
+    background-color: wheat;
+}
+.home-info{
+  margin-top: -105px;
+}
+.home-info h1{
+    font-size: 55px;
+    color: brown;
+}
+.home-info h2{
+    font-size: 32px;
+    margin-top: -10px;
+}
+.home-info p{
+    font-size: 16px;
+    margin: 10px 0 25px;
+}
+.home-info .btn-sci{
+    display: flex;
+    align-items: center;
+}
+.btn{
+    display: inline-block;
+    padding: 10px 30px;
+    background: wheat;
+    border: 2px solid green;
+    border-radius: 40px;
+    box-shadow: 0 0 10px black;
+    font-size: 16px;
+    color: black;
+    font-weight: 600;
+    transition: 5s;
+}
+  
+.btn:hover{
+    background: transparent;
+    color: black;
+    box-shadow: none;
+}
+  
+.home-info .btn-sci .sci{
+    margin-left: 20px;
+}
+.home-info .btn-sci .sci a{
+    display: inline-flex;
+    padding: 8px;
+    border: 2px solid green;
+    border-radius: 50%;
+    font-size: 20px;
+    color: green;
+    margin: 0 8px;
+}
+.home-info .btn-sci .sci a:hover{
+    background: wheat;
+    color: #1f242d;
+    box-shadow: 0 0 10px #966;
+}
+.img-item img{
+    border-radius: 15px;
+    margin-left: 10px;
+
+}
+
+
+#about{
+  background-color: wheat;
+}
+.me{
+    text-align: center;
+    font-size: 40px;
+    color: brown;
+    margin-top: 50px;
+}
+.abt{
+    display: flex;
+    padding: 10px;
+}
+.abt p{
+    font-size: 25px;
+}
+.abt img{
+    border-radius: 15px;
+}
+section{
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background: #fff;
+    border-radius: 8px;
+}
+.btn2{
+    background-color: bisque;
+    border: 1px solid brown;
+    padding: 10px;
+    color: brown;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+.btn2:hover{
+    background-color: brown;
+    color: white
+}
+
+.services{
+  background-color: wheat;
+}
+.services h1{
+    text-align: center;
+    font-size: 40px;
+    color: brown;
+    margin-top: 50px;
+}
+.services .offer-p{
+    text-align: center;
+    font-size: 18px;
+}
+#alloffer h2{
+    margin-top: 30%;
+    text-align: center;
+    color: brown;
+}
+#alloffer p{
+    text-align: center;
+    color: rgb(49, 49, 49);
+    line-height: 20px;
+}
+#alloffer{
+    padding: 15px;
+    margin: 15px;
+    border: 1px solid rgb(157, 128, 128);
+    border-radius: 15px;
+    height: 50vh;
+}
+
+#alloffer img{
+    margin: 3px;
+}
+#alloffer:hover{
+    opacity: 0.5;
+}
+.offer-items{
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    margin-left: 120px;
+}
+.offer1{
+    border: 2px solid black;
+
+}
+.offer2{
+    border: 2px solid black;
+}
+.offer3{
+    border: 2px solid black;
+}
+
+.portfolio{
+  background-color: wheat;
+}
+#allportfolio h2{
+    margin-top: 30px;
+    text-align: center;
+    color: brown;
+  }
+  #allportfolio p{
+    text-align: center;
+    color: rgb(49, 49, 49);
+    line-height: 20px;
+  }
+  .portfolio-items{
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    margin-left: 120px;
+  }
+  #allportfolio{
+    padding: 15px;
+    margin: 15px;
+    border: 1px solid rgb(157, 128, 128);
+    border-radius: 15px;
+    height: 50vh;
+  }
+  .portfolio h1{
+    text-align: center;
+    font-size: 40px;
+    color: brown;
+    margin-top: 50px;
+  }
+  .portfolio .portfolio-p{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 20px;
+    width: 70%;
+    margin-left: 180px;
+  }
+  #allportfolio:hover{
+    background-color: rgb(226, 212, 196);
+  }
+  
+  .contact{
+    background-color: wheat;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  .contact h1{
+    text-align: center;
+    font-size: 40px;
+    color: brown;
+    margin-top: 50px;
+  }
+  form{
+    background-color: rgb(38, 58, 38);
+    width: 60%;
+    margin-left: 150px;
+    margin-top: 40px;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 40px;
+  }
+  form p{
+    color: white;
+    margin-bottom: 10px;
+    margin-top: 10px;
+  }
+  input[type=text]{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: wheat;
+    border-bottom: 1px solid white;
+  }
+  input[type=email]{
+    background-color: wheat;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-bottom: 1px solid white;
+    border-radius: 5px;
+  }
+  input[type=submit]{
+    background-color: whitesmoke;
+    color: brown;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 30px;
+  }
+  input[text=submit]:hover{
+    background-color: rgb(195, 180, 161);
+  }
+  form textarea{
+    width: 100%;
+    border-radius: 8px;
+  }
+  
+  footer{
+    background-color: wheat;
+    color: black;
+  }
+  .footwear a{
+    text-align: center;
+    font-size: 40px;
+    color: white;
+    margin-top: 40px;
+    margin-left: 570px;
+  }
+  .footwear p{
+    text-align: center;
+    padding-bottom: 40px;
+  }
+  .footwear .fp{
+    margin-top: 1px;
+  }
